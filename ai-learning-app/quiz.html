@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Quiz</title>
+</head>
+
+<body>
+
+    <h1>Simple Quiz</h1>
+
+    <p>What does HTML stand for?</p>
+
+    <button onclick="checkAnswer('a')">Hyper Text Markup Language</button>
+    <button onclick="checkAnswer('b')">High Tech Machine Learning</button>
+    <button onclick="checkAnswer('c')">Hyperlink Transfer Model Language</button>
+
+    <p id="result"></p>
+
+    <script>
+        function checkAnswer(answer) {
+            if (answer === 'a') {
+                document.getElementById("result").innerText = "Correct!";
+            } else {
+                document.getElementById("result").innerText = "Wrong answer";
+            }
+        }
+    </script>
+
+    <a href="dashboard.html">Back to Dashboard</a>
+
+</body>
+
+</html>
